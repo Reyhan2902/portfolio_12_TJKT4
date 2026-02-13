@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reyhan Aditia firza | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0a0b10;
+            --accent-cyan: #22d3ee;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-dark);
+            color: #e2e8f0;
+        }
+        .code-font {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .glow:hover {
+            box-shadow: 0 0 20px rgba(34, 211, 238, 0.3);
+        }
+    </style>
+</head>
+<body class="selection:bg-cyan-500 selection:text-white">
+
+    <!-- Navigasi Sederhana -->
+    <nav class="fixed w-full z-50 bg-[#0a0b10]/80 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-cyan-400 font-bold code-font tracking-tighter text-lg">
+                <span class="text-white">&lt;</span>REY<span class="text-white">/&gt;</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-400">
+                <a href="#intro" class="hover:text-cyan-400 transition-colors">Intro</a>
+                <a href="#skills" class="hover:text-cyan-400 transition-colors">Skills</a>
+                <a href="#blog" class="hover:text-cyan-400 transition-colors">Blog</a>
+                <a href="#projects" class="hover:text-cyan-400 transition-colors">Projects</a>
+                <a href="#contact" class="hover:text-cyan-400 transition-colors">contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SECTION 1: INTRO -->
+    <section id="intro" class="min-h-screen flex items-center pt-20 px-6">
+        <div class="max-w-4xl mx-auto">
+            <p class="text-cyan-400 code-font mb-4 tracking-widest uppercase text-sm"># hello world</p>
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight">
+                saya Reyhan Aditia Firza.
+            </h1>
+            <p class="text-lg md:text-xl text-slate-400 leading-relaxed max-w-2xl mb-8">
+                Lulusan <span class="text-white font-semibold">SMK Cyber Media</span> yang hobi ngulik kabel dan baris kode. Gue bikin portfolio ini buat nunjukin apa aja yang udah gue bikin, dari instalasi jaringan gedung sampe script Python yang bikin data jadi lebih "manusiawi".
+            </p>
+            <div class="flex space-x-4">
+                <a href="#projects" class="bg-cyan-500 text-black px-6 py-3 rounded-lg font-bold hover:bg-cyan-400 transition-all shadow-lg shadow-cyan-500/20">Lihat Project</a>
+                <a href="#skills" class="border border-white/10 px-6 py-3 rounded-lg font-bold hover:bg-white/5 transition-all text-white">Skillset</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: SKILLS -->
+    <section id="skills" class="py-24 px-6 bg-white/[0.02]">
+        <div class="max-w-5xl mx-auto">
+            <div class="mb-12">
+                <h2 class="text-3xl font-bold text-white mb-2">Tech Stack</h2>
+                <div class="h-1 w-20 bg-cyan-500"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Networking -->
+                <div class="p-6 rounded-2xl bg-white/5 border border-white/10 glow">
+                    <h3 class="text-cyan-400 code-font font-bold mb-4 uppercase tracking-wider">/ Infrastructure</h3>
+                    <ul class="space-y-3 text-slate-300">
+                        <li class="flex items-center"><span class="w-2 h-2 bg-cyan-500 rounded-full mr-3"></span> Cisco & Mikrotik Routing</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-cyan-500 rounded-full mr-3"></span> Debian Server Management</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-cyan-500 rounded-full mr-3"></span> Maintanance & Troubleshooting</li>
+                    </ul>
+                </div>
+                <!-- Programming -->
+                <div class="p-6 rounded-2xl bg-white/5 border border-white/10 glow">
+                    <h3 class="text-cyan-400 code-font font-bold mb-4 uppercase tracking-wider">/ Development</h3>
+                    <ul class="space-y-3 text-slate-300">
+                        <li class="flex items-center"><span class="w-2 h-2 bg-cyan-500 rounded-full mr-3"></span> HTML & Modern CSS</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-cyan-500 rounded-full mr-3"></span> JavaScript Logic</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-cyan-500 rounded-full mr-3"></span> Python Dasar (Data Flow & Logic)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: BLOG -->
+    <section id="blog" class="py-24 px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl font-bold text-white mb-2">Blog Pribadi</h2>
+                    <div class="h-1 w-20 bg-cyan-500"></div>
+                </div>
+                <p class="text-slate-500 text-sm italic">Coretan tentang IT dan keseharian...</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Blog Item -->
+                <div class="bg-white/5 p-6 rounded-xl hover:bg-white/10 transition-colors group cursor-pointer">
+                    <p class="text-xs text-cyan-400 mb-2 code-font">2026/02/10</p>
+                    <h4 class="text-xl font-bold text-white mb-3 group-hover:text-cyan-400">Pentingnya Diagram Data buat Pemula</h4>
+                    <p class="text-sm text-slate-400">Kenapa flowchart lebih penting daripada langsung ngetik kode? Ini alasannya...</p>
+                </div>
+                <div class="bg-white/5 p-6 rounded-xl hover:bg-white/10 transition-colors group cursor-pointer">
+                    <p class="text-xs text-cyan-400 mb-2 code-font">2026/01/25</p>
+                    <h4 class="text-xl font-bold text-white mb-3 group-hover:text-cyan-400">Tips Config Router Cisco</h4>
+                    <p class="text-sm text-slate-400">Sharing pengalaman konfigurasi pas lagi maintanance rutin di sekolah.</p>
+                </div>
+                <div class="bg-white/5 p-6 rounded-xl hover:bg-white/10 transition-colors group cursor-pointer">
+                    <p class="text-xs text-cyan-400 mb-2 code-font">2025/12/15</p>
+                    <h4 class="text-xl font-bold text-white mb-3 group-hover:text-cyan-400">Pengalaman Magang di Diskominfotik</h4>
+                    <p class="text-sm text-slate-400">Suka duka narik kabel dan belajar infrastruktur di instansi pemerintah.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: PROJECTS -->
+    <section id="projects" class="py-24 px-6 bg-white/[0.02]">
+        <div class="max-w-5xl mx-auto">
+            <div class="mb-12">
+                <h2 class="text-3xl font-bold text-white mb-2">Featured Projects</h2>
+                <div class="h-1 w-20 bg-cyan-500"></div>
+            </div>
+            <div class="grid grid-cols-1 gap-12">
+                <!-- Project 1 -->
+                <div class="flex flex-col md:flex-row gap-8 items-center">
+                    <div class="w-full md:w-1/2 overflow-hidden rounded-2xl bg-white/10 aspect-video flex items-center justify-center">
+                        <span class="text-slate-500 italic"></span>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <span class="text-cyan-400 text-xs font-bold uppercase tracking-widest code-font">Networking Experience</span>
+                        <h3 class="text-2xl font-bold text-white mt-2 mb-4">Instalasi Jaringan Gedung Diskominfotik</h3>
+                        <p class="text-slate-400 mb-6 leading-relaxed">
+                            Pas magang di Diskominfotik, gue handle instalasi jaringan buat satu gedung penuh. Dari narik kabel sampe pastiin tiap workstation dapet koneksi yang stabil.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-white/5 rounded text-xs text-slate-300">UTP Cable</span>
+                            <span class="px-3 py-1 bg-white/5 rounded text-xs text-slate-300">Switching</span>
+                            <span class="px-3 py-1 bg-white/5 rounded text-xs text-slate-300">Infrastruktur</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="flex flex-col md:flex-row-reverse gap-8 items-center">
+                    <div class="w-full md:w-1/2 overflow-hidden rounded-2xl bg-white/10 aspect-video flex items-center justify-center border border-white/5">
+                        <span class="text-slate-500 italic"></span>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <span class="text-cyan-400 text-xs font-bold uppercase tracking-widest code-font">Web Development</span>
+                        <h3 class="text-2xl font-bold text-white mt-2 mb-4">Custom Marketplace Website</h3>
+                        <p class="text-slate-400 mb-6 leading-relaxed">
+                            Bikin website marketplace pake HTML dan JS. Bukan cuma soal tampilan, tapi gimana caranya user gampang buat nyari dan beli barang.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-white/5 rounded text-xs text-slate-300">HTML</span>
+                            <span class="px-3 py-1 bg-white/5 rounded text-xs text-slate-300">JavaScript</span>
+                            <span class="px-3 py-1 bg-white/5 rounded text-xs text-slate-300">Tailwind</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="flex flex-col md:flex-row gap-8 items-center">
+                    <div class="w-full md:w-1/2 overflow-hidden rounded-2xl bg-white/10 aspect-video flex items-center justify-center">
+                        <span class="text-slate-500 italic">[Image of Python Data Diagram]</span>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <span class="text-cyan-400 text-xs font-bold uppercase tracking-widest code-font">Data & Automation</span>
+                        <h3 class="text-2xl font-bold text-white mt-2 mb-4">Data Visualization & Flowchart Logic</h3>
+                        <p class="text-slate-400 mb-6 leading-relaxed">
+                            Hasil pelatihan Python dasar gue: bikin alur diagram data yang rapi biar orang awam sekalipun ngerti gimana data itu bergerak di sistem.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-white/5 rounded text-xs text-slate-300">Python</span>
+                            <span class="px-3 py-1 bg-white/5 rounded text-xs text-slate-300">Flowchart</span>
+                            <span class="px-3 py-1 bg-white/5 rounded text-xs text-slate-300">Logic</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+     <section id="contact">
+ <footer class="py-20 border-t border-white/5 text-center px-6 relative overflow-hidden">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-2xl font-bold text-white mb-4">Tertarik kolaborasi?</h2>
+            <p class="text-slate-400 mb-8">Gue selalu terbuka buat diskusi soal jaringan atau project web.</p>
+            <div class="flex justify-center space-x-6 mb-12">
+                <!-- Placeholder for social links -->
+                <a href="https://wa.me/6285773057064"><div class="w-10 h-10 glass rounded-full flex items-center justify-center hover:bg-indigo-500 transition-all cursor-pointer font-bold">Wa</div></a>
+                <a href="https://www.instagram.com/zhaawrayyy?igsh=NzNtaW11emoybmw3"><div class="w-10 h-10 glass rounded-full flex items-center justify-center hover:bg-indigo-500 transition-all cursor-pointer font-bold">Ig</div></a>
+                <a href="https://www.facebook.com/share/18Pm5m9qdn/"><div class="w-10 h-10 glass rounded-full flex items-center justify-center hover:bg-indigo-500 transition-all cursor-pointer font-bold">Fb</div></a>
+            </div>
+            <p class="text-slate-600 text-[10px] uppercase tracking-[0.4em] code-font">&copy; 2026 REYHAN ADITIA FIRZA. SEMUA KODE AMAN.</p>
+        </div>
+    </footer>
+</section>
+</body>
+</html>
